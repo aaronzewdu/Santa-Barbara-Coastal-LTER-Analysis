@@ -87,11 +87,6 @@ library(zoo)          # Time series objects
 library(knitr)        # Report generation
 ```
 
-### System Requirements
-- R version 3.6.0 or higher
-- Minimum 4GB RAM recommended
-- Storage: ~100MB for data and outputs
-
 ## File Structure
 
 ```
@@ -191,12 +186,6 @@ Santa Barbara Coastal LTER, & Jenifer E Dugan. (2018). SBC LTER: Beach:
 Time-series of beach wrack cover and biomass, ongoing since 2008. 
 LTER Network Member Node.
 ```
-
-## Contact
-
-**Author**: Aaron Zewdu  
-**Email**: aaronzewdu@ucsb.edu  
-**Institution**: University of California, Santa Barbara
 
 ## Acknowledgments
 
